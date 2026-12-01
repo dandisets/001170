@@ -38,8 +38,9 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 352083757265
-  numberOfFiles: 12
+  numberOfBytes: 364624810244
+  numberOfFiles: 13
+  numberOfSamples: 1
   numberOfSubjects: 8
   schemaKey: AssetsSummary
   species:
@@ -53,6 +54,7 @@ assetsSummary:
   - OpticalChannel
   - TwoPhotonSeries
   - ImagingPlane
+  - RoiResponseSeries
 citation: Moss, Elizabeth H.; Ling, Doris; Smith, Cameron L.; Deng, Feiyang; Kroeger,
   Ryan; Pirhayati, Delaram; Navlakha, Saket; Pfaffinger, Paul; Patel, Ankit; Reimer,
   Jacob; Raman, Baranidharan; Arenkiel, Benjamin R. (2026) Mesoscale Two-Photon Calcium
