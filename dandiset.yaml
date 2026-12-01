@@ -21,8 +21,6 @@ access:
   status: dandi:OpenAccess
 assetsSummary:
   approach:
-  - name: behavioral approach
-    schemaKey: ApproachType
   - name: microscopy approach; cell population imaging
     schemaKey: ApproachType
   dataStandard:
@@ -30,16 +28,14 @@ assetsSummary:
     name: Neurodata Without Borders (NWB)
     schemaKey: StandardsType
   measurementTechnique:
-  - name: behavioral technique
-    schemaKey: MeasurementTechniqueType
-  - name: two-photon microscopy technique
+  - name: surgical technique
     schemaKey: MeasurementTechniqueType
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
-  - name: surgical technique
+  - name: two-photon microscopy technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 606315757921
-  numberOfFiles: 21
+  numberOfBytes: 352637872248
+  numberOfFiles: 12
   numberOfSamples: 1
   numberOfSubjects: 8
   schemaKey: AssetsSummary
@@ -48,13 +44,12 @@ assetsSummary:
     name: Mus musculus - House mouse
     schemaKey: SpeciesType
   variableMeasured:
-  - SpatialSeries
-  - ProcessingModule
-  - PlaneSegmentation
-  - OpticalChannel
   - TwoPhotonSeries
-  - ImagingPlane
+  - OpticalChannel
   - RoiResponseSeries
+  - ImagingPlane
+  - PlaneSegmentation
+  - ProcessingModule
 citation: Moss, Elizabeth H.; Ling, Doris; Smith, Cameron L.; Deng, Feiyang; Kroeger,
   Ryan; Pirhayati, Delaram; Navlakha, Saket; Pfaffinger, Paul; Patel, Ankit; Reimer,
   Jacob; Raman, Baranidharan; Arenkiel, Benjamin R. (2026) Mesoscale Two-Photon Calcium
